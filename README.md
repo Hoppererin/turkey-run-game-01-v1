@@ -1,9 +1,15 @@
 # Turkey Run — The Great Escape
 
+[![make.fun · turkey-run-game-01](https://make.fun/badge/turkey-run-game-01.svg)](https://make.fun/bounty/turkey-run-game-01?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+[![rank](https://make.fun/badge/turkey-run-game-01/Hoppererin/turkey-run-game-01-v1/rank.svg)](https://make.fun/bounty/turkey-run-game-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+[![reward](https://make.fun/badge/turkey-run-game-01/Hoppererin/turkey-run-game-01-v1/reward.svg)](https://make.fun/bounty/turkey-run-game-01?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+
 Thanksgiving is coming, and one turkey refuses to be dinner. Outrun the
 farmer across 1500 m of farm, jump the fences and the glowing oven, slide
 under the swinging carving knife, and grab every ear of corn on the way to
 the farm gate — and freedom.
+
+Built for make.fun's [turkey-run-game-01](https://make.fun/bounty/turkey-run-game-01) bounty ($250 in USDC).
 
 ## How to play
 
