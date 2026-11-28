@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Turkey Run — The Great Escape</title>
+<style>
+  html, body {
+    margin: 0; padding: 0; height: 100%;
+    background: #2b1d0e;
+    display: flex; align-items: center; justify-content: center;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  #wrap { position: relative; width: min(100vw, 177.78vh); aspect-ratio: 16 / 9; }
+  canvas {
+    width: 100%; height: 100%; display: block;
+    background: #8fd3ff; cursor: pointer;
+    image-rendering: auto;
+  }
+  #hint {
+    position: absolute; left: 0; right: 0; bottom: 8px;
+    text-align: center; color: rgba(255, 246, 224, 0.85);
+    font-size: 14px; pointer-events: none;
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.6);
+  }
+</style>
+</head>
+<body>
+  <div id="wrap">
+    <canvas id="game" width="1280" height="720"></canvas>
+    <div id="hint">SPACE jump &nbsp;·&nbsp; ↓ slide &nbsp;·&nbsp; P pause &nbsp;·&nbsp; M mute</div>
+  </div>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
